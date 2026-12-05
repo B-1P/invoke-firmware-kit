@@ -83,9 +83,10 @@ USB driver once, put the speaker in flashing mode, run `run.bat` from the
 ## After flashing
 
 - **Wi-Fi:** about a minute after power-on, the speaker opens a Wi-Fi
-  network called `Invoke-Setup-XXXX`. Join it from your phone, pick your
-  network on the page that opens and enter its password. Details, and how
-  to change networks later, are in [docs/WIFI-SETUP.md](docs/WIFI-SETUP.md).
+  network called `Invoke-Setup-XXXX`. Join it from your phone, open
+  192.168.4.1 in a browser, pick your network on the page that opens and
+  enter its password. Details, and how to change networks later, are in
+  [docs/WIFI-SETUP.md](docs/WIFI-SETUP.md).
   (Built with `--wifi`, it joins your network directly.)
 - **Network:** find the speaker's IP address in your router's list of devices; its hostname is `harman`. Reserving that
   address in your router's DHCP settings is a good idea.
